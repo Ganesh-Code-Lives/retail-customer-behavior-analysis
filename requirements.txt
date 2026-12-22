@@ -1,0 +1,5 @@
+pandas>=2.0.0
+# Optional (only needed to connect Python to PostgreSQL or MySQL):
+# sqlalchemy>=2.0.0
+# psycopg2-binary>=2.9.0
+# pymysql>=1.1.0
