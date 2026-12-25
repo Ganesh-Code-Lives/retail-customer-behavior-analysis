@@ -11,7 +11,8 @@ An end-to-end data analysis project exploring **3,900 retail customer transactio
 
 1. **Data Cleaning & Feature Engineering (Python):** Loaded `customer_shopping_behavior.csv` in pandas, filled 37 missing `Review Rating` values using category medians, standardized columns to `snake_case`, created `age_group` and `purchase_frequency_days`, and removed the redundant `promo_code_used` column.
 2. **Business Analysis (SQL):** Wrote 10 PostgreSQL queries using `GROUP BY`, subqueries, CTEs, `CASE` statements, and `ROW_NUMBER()` to uncover revenue drivers, customer segments, discount dependency, and subscription trends.
-3. **Visualization (Power BI):** Interactive dashboard (`customer_behavior_dashboard.pbix`) tracking KPIs ($59.76 AOV, 3.75 avg rating, 27% subscribers) with slicers for gender, category, subscription status, and shipping type.
+3. **Visualization (Power BI):<img width="1057" height="595" alt="image" src="https://github.com/user-attachments/assets/0e97b6cb-127e-4b3e-91cf-c603597c911f" />
+** Interactive dashboard (`customer_behavior_dashboard.pbix`) tracking KPIs ($59.76 AOV, 3.75 avg rating, 27% subscribers) with slicers for gender, category, subscription status, and shipping type.
 4. **Summary Report (PDF):** 1-page overview report (`Customer_Shopping_Behavior_Report.pdf`) highlighting findings and business recommendations.
 
 ---
